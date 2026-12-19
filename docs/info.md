@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+A small programmable CPU whose instructions read and write pins and count cycles, so UART, SPI and I2C run as programs instead of fixed hardware. (Architecture details to come.)
 
 ## How to test
 
-Explain how to use your project
+Load a program into the chip, then check the pin waveforms. (Test details to come.)
 
 ## External hardware
 
